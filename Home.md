@@ -1,6 +1,7 @@
 Backlinks:
-
-- 2016-02 http://meta.stackoverflow.com/questions/316702/how-easy-is-it-to-farm-reputation
+- 2016-02 http://meta.stackoverflow.com/questions/316702/how-easy-is-it-to-farm-reputation Led to private chats at:
+  - http://chat.stackoverflow.com/rooms/5293/full-blue-moon-aka-the-blue-room
+  - http://chat.meta.stackexchange.com/rooms/368/community-growth
 - 2015-12 http://stackoverflow.com/questions/15907800/how-to-persist-cookies-between-different-casperjs-processes#comment56660603_16954187
 - 2015-12 http://stackoverflow.com/questions/13376189/how-to-login-into-a-website-with-casperjs/16906373#comment56660576_13376189
 - 2015-12 http://stackapps.com/questions/6729/stack-overflow-vote-fraud-script
