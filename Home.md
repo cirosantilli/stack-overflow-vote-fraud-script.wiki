@@ -1,4 +1,6 @@
 Backlinks:
+
+- 2018-11 https://chat.meta.stackexchange.com/transcript/1269
 - 2016-02 http://meta.stackoverflow.com/questions/316702/how-easy-is-it-to-farm-reputation Led to private chats at:
   - http://chat.stackoverflow.com/rooms/5293/full-blue-moon-aka-the-blue-room
   - http://chat.meta.stackexchange.com/rooms/368/community-growth
